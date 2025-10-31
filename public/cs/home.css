@@ -1,0 +1,283 @@
+body {
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #f7f7f7;
+    color: #007f3f;
+    font-weight: bold;
+    padding: 10px 20px;
+}
+
+header .header-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+header img {
+    width: 24px;
+}
+
+header span {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* Navbar */
+.navbar-custom {
+    background-color: #007f3f;
+    color: white;
+}
+
+.navbar-custom .nav-link {
+    color: white;
+    font-weight: bold;
+}
+
+.navbar-custom .nav-link:hover {
+    text-decoration: underline;
+}
+
+.powered {
+    font-size: 12px;
+    color: #e0e0e0;
+}
+
+.powered {
+    font-size: 12px;
+    color: #e0e0e0;
+    white-space: nowrap;
+    /* ek line me rakhe */
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.google-logo {
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero-section img {
+    width: 100%;
+    height: auto;
+}
+
+.hero-btn {
+    background-color: #007f3f;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.hero-btn:hover {
+    background-color: #005f2a;
+}
+
+/* vedio */
+.video-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    /* Center video horizontally */
+    margin: 20px 0;
+    /* Top & bottom spacing */
+}
+
+.full-video {
+    width: 90%;
+    /* 96% of container width, side space kam hogaya */
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* heading  */
+.welcome-section {
+    text-align: center;
+    /* center text */
+    color: #007f3f;
+    /* blue/greenish color (a nice professional shade) */
+    font-family: "Arial", sans-serif;
+    /* clean font */
+    font-size: 32px;
+    /* large readable font */
+    font-weight: bold;
+    /* bold text */
+    margin: 40px 20px;
+    /* top-bottom & left-right spacing */
+}
+
+/* Responsive font for mobile */
+@media (max-width: 576px) {
+    .welcome-section {
+        font-size: 24px;
+        margin: 20px 10px;
+    }
+}
+
+/* about section  */
+.welcome-section {
+    color: #007f3f;
+    font-weight: bold;
+    font-size: 2.2rem;
+    margin-top: 40px;
+}
+
+.about-section {
+    font-size: 1.1rem;
+    margin-top: 20px;
+    color: #333;
+    line-height: 1.8;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 576px) {
+    .welcome-section {
+        font-size: 1.6rem;
+    }
+
+    .about-section {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+}
+
+/* Card hover animation */
+.card-hover {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Card title hover effect */
+.card-hover .card-title {
+    transition: color 0.3s ease;
+}
+
+.card-hover:hover .card-title {
+    color: #007f3f;
+}
+
+/* Button styling */
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: #1e7e34;
+    border-color: #1c7430;
+    transform: scale(1.05);
+}
+
+/* Card text styling */
+.card-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .card-hover {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-title {
+        font-size: 18px;
+    }
+
+    .card-text {
+        font-size: 14px;
+    }
+
+    .btn-lg {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+/* about deploma  */
+.point-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+  background-color: #fff; /* default */
+}
+
+.point-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  background-color: #007F3F; /* hover background color */
+  color: #fff; /* text color change */
+}
+
+.point-card:hover i {
+  color: #ffd700; /* icon color on hover */
+}
+
+.point-card h5,
+.point-card p {
+  transition: color 0.3s ease;
+}
+
+.point-card:hover h5,
+.point-card:hover p {
+  color: #fff;
+}
+
+/* term and condittions  */
+ul.list-unstyled li {
+  text-align: left; /* ensure left alignment */
+}
+ul.list-unstyled li span {
+  font-size: 1.2rem; /* slightly larger dot */
+}
+
+/* footer */
+/* Footer links */
+.footer-links li a {
+  display: inline-block;
+  position: relative;
+  color: #ffffff; /* link color */
+  text-decoration: none; /* remove default underline */
+  transition: color 0.3s ease;
+}
+
+/* Hover color and underline effect */
+.footer-links li a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px; /* thickness of underline */
+  left: 0;
+  bottom: -3px; /* space below text */
+  background-color: #00ff7f; /* underline color */
+  transition: width 0.3s ease;
+}
+
+.footer-links li a:hover::after {
+  width: 100%;
+}
+
+.footer-links li a:hover {
+  color: #00ff7f; /* optional: change text color on hover */
+}
+.footer-heading {
+  font-weight: bold;
+  color: #00ff7f; /* new heading color */
+  position: relative;
+  display: inline-block;
+  cursor: default;
+}
